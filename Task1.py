@@ -18,7 +18,7 @@ class Library:
         self.__book_name = book_name
         self.__author = author
         self.__available_copies = available_copies
-    def borrow_book():
+    def borrow_book(self):
         if self.__available_copies >0:
             self.__available_copies= self.__available_copies - 1
             print("Borrowed")
@@ -29,8 +29,8 @@ class Library:
         print("Book returned")
     def get_available_copies(self):
         return self.__available_copies
-obj=Library("The Story of a lost temple", "Harish",5)
+obj = Library("The Story of a lost temple", "Harish",5)
 obj.borrow_book()
 obj.return_book()
-obj.get_available_copies
+print("Copies:",obj.get_available_copies())
 
